@@ -1,0 +1,100 @@
+@import "variables.less";
+@import "header.less";
+@import "footer.less";
+
+.hero-section {
+    text-align: center;
+    padding: 3.5rem 1.5rem;
+    background: linear-gradient(135deg, @primary-blue 0%, #283593 60%, @primary-orange 100%);
+    color: @white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+
+    h1 {
+        font-size: 2.3rem;
+        text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .slogan {
+        font-style: italic;
+        color: @accent-yellow;
+        font-weight: 600;
+        font-size: 1.2rem;
+    }
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 0.5rem;
+    background: linear-gradient(45deg, @primary-orange, #ff7043);
+    color: @white;
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.05rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(230, 81, 0, 0.5);
+        background: linear-gradient(45deg, #ff7043, @primary-orange);
+    }
+}
+
+.main-content {
+    max-width: 900px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+}
+
+.info-card {
+    background: @white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    border-top: 5px solid @primary-orange;
+    width: 100%;
+
+    h2 {
+        color: @primary-blue;
+        font-size: 1.6rem;
+        margin-bottom: 1rem;
+        text-align: center;
+        display: block;
+        position: relative;
+        padding-bottom: 0.5rem;
+
+        &::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: @accent-yellow;
+            margin: 0.5rem auto 0 auto;
+            border-radius: 2px;
+        }
+    }
+
+    p {
+        font-size: 1.1rem;
+        color: #444;
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+    &.highlight {
+        border-top: 5px solid @primary-blue;
+        background: #fdfdfd;
+    }
+}

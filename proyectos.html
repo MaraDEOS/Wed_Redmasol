@@ -1,11 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>{{pageTitle}}</title>
+    <link rel="stylesheet" href="less/style.less">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    
+    {{> header}}
+
+    <main class="main-content">
+        <section class="info-card">
+            <h2>{{sectionTitle}}</h2>
+            <p>{{content}}</p>
+        </section>
+    </main>
+
+    {{> footer}}
 </body>
 </html>

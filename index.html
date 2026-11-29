@@ -1,11 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Asociación Red Madres Solidarias - Portal Web Oficial">
+    <title>{{pageTitle}}</title>
+    <link rel="stylesheet" href="less/style.less">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    
+    {{> header}}
+
+    <section class="hero-section">
+        <h1>{{hero.title}}</h1>
+        <p class="slogan">{{hero.slogan}}</p>
+        <a href="{{hero.btnUrl}}" class="btn-primary">{{hero.btnText}}</a>
+    </section>
+
+    <main class="main-content">
+        {{#each cards}}
+        <section class="info-card {{#if highlight}}highlight{{/if}}">
+            <h2>{{title}}</h2>
+            <p>{{text}}</p>
+        </section>
+        {{/each}}
+    </main>
+
+    {{> footer}}
 </body>
 </html>
