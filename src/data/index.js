@@ -2,6 +2,8 @@ import eventosData from './pages/eventos.js';
 import programasData from './pages/programas.js';
 import proyectosData from './pages/proyectos.js';
 import galeriaData from './pages/galeria.js';
+import acercaData from './pages/acercade.js';
+import conocenosData from './pages/conocenos.js';
 
 export const getData = (page) => {
     let contextData = {
@@ -27,6 +29,7 @@ export const getData = (page) => {
         case '/index.html':
             contextData = {
                 ...contextData,
+                ...conocenosData,
                 pageTitle: "Asociación Red Madres Solidarias - Inicio",
                 hero: {
                     title: "Asociación Red Madres Solidarias",

@@ -3,29 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Asociación Red Madres Solidarias - Portal Web Oficial">
+    <meta name="description" content="Conoce la Asociación Red Madres Solidarias y su trabajo por la inclusión y el apoyo a las familias en Honduras.">
     <title>{{pageTitle}}</title>
     <link rel="stylesheet" href="less/style.less">
     <script src="js/main.js" defer></script>
 </head>
 <body>
     {{> header}}
-
-    <section class="hero-section">
+    <section class="hero-section conocenos-hero">
+        <span class="hero-eyebrow">Bienvenidos a REDMASOL</span>
         <h1>{{hero.title}}</h1>
         <p class="slogan">{{hero.slogan}}</p>
         <a href="{{hero.btnUrl}}" class="btn-primary">{{hero.btnText}}</a>
     </section>
-
-    <main class="main-content">
-        {{#each cards}}
-        <section class="info-card {{#if highlight}}highlight{{/if}}">
-            <h2>{{title}}</h2>
-            <p>{{text}}</p>
+    <main class="conocenos-container">
+        <section class="conocenos-intro">
+            <div class="conocenos-intro__text">
+                <span class="section-kicker">Quiénes somos</span>
+                <h2>{{conocenosIntro.titulo}}</h2>
+                <p>{{conocenosIntro.texto}}</p>
+                <a href="acercade.html" class="btn-secondary">Conoce más sobre nosotros</a>
+            </div>
+            <div class="conocenos-intro__image">
+                <img src="{{conocenosIntro.imagen}}" alt="{{conocenosIntro.alt}}">
+            </div>
         </section>
-        {{/each}}
+        <section class="conocenos-benefits">
+            <div class="section-header">
+                <h2>Lo que nos mueve</h2>
+                <p>Trabajamos para crear oportunidades y fortalecer a las familias.</p>
+            </div>
+            <div class="conocenos-grid">
+                {{#each conocenosCards}}
+                <article class="conocenos-card">
+                    <span class="conocenos-card__icon">{{icono}}</span>
+                    <h3>{{titulo}}</h3>
+                    <p>{{texto}}</p>
+                </article>
+                {{/each}}
+            </div>
+        </section>
+        <section class="conocenos-callout">
+            <h2>{{conocenosCallout.titulo}}</h2>
+            <p>{{conocenosCallout.texto}}</p>
+            <div class="callout-actions">
+                {{#each conocenosCallout.botones}}
+                <a href="{{url}}" class="btn-primary">{{texto}}</a>
+                {{/each}}
+            </div>
+        </section>
     </main>
-
     {{> footer}}
 </body>
 </html>

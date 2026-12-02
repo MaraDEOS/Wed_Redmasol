@@ -1,0 +1,112 @@
+/* Pantalla: Acerca de nosotros */
+.about-page {
+    max-width: 1120px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.about-hero {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    border-radius: @radius-lg;
+    color: @white;
+    background: linear-gradient(135deg, @primary-blue 0%, @primary-blue-mid 65%, @primary-orange 100%);
+    box-shadow: 0 7px 20px rgba(20, 35, 70, 0.16);
+
+    .section-kicker { color: @accent-yellow; }
+
+    h1 {
+        font-size: clamp(2rem, 4vw, 2.7rem);
+        margin: 0.4rem 0 0.6rem;
+    }
+
+    p {
+        max-width: 740px;
+        margin: 0 auto;
+        color: rgba(255, 255, 255, 0.92);
+        font-size: 1.05rem;
+    }
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.4rem;
+    margin: 2rem 0;
+}
+
+.about-card {
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: @white;
+    border-radius: @radius-lg;
+    border-top: 4px solid @primary-orange;
+    box-shadow: 0 5px 17px rgba(20, 35, 70, 0.08);
+
+    h2 {
+        color: @primary-blue;
+        font-size: 1.25rem;
+        margin: 0.6rem 0;
+    }
+
+    p {
+        color: @text-body;
+        line-height: 1.7;
+        font-size: 0.96rem;
+    }
+
+    &__icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        color: @white;
+        background: linear-gradient(135deg, @primary-orange, @accent-amber);
+        font-size: 1.8rem;
+    }
+}
+
+.about-commitment {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    background: @white;
+    border-radius: @radius-lg;
+    box-shadow: 0 5px 17px rgba(20, 35, 70, 0.08);
+
+    h2 {
+        color: @primary-blue;
+        font-size: 1.7rem;
+        margin: 0.35rem 0 0.7rem;
+    }
+
+    p {
+        color: @text-body;
+        line-height: 1.7;
+        margin-bottom: 1rem;
+    }
+
+    img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        border-radius: @radius-md;
+    }
+}
+
+@media (max-width: @break-tablet) {
+    .about-grid { grid-template-columns: 1fr 1fr; }
+    .about-card:last-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: @break-mobile) {
+    .about-page { margin: 2rem auto; padding: 0 1rem; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-card:last-child { grid-column: auto; }
+    .about-commitment { grid-template-columns: 1fr; padding: 1.4rem; }
+    .about-commitment img { height: 220px; }
+}
