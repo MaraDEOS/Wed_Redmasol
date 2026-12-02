@@ -1,6 +1,7 @@
 import eventosData from './pages/eventos.js';
 import programasData from './pages/programas.js';
 import proyectosData from './pages/proyectos.js';
+import galeriaData from './pages/galeria.js';
 
 export const getData = (page) => {
     let contextData = {
@@ -92,9 +93,7 @@ export const getData = (page) => {
         case '/galeria.html':
             contextData = {
                 ...contextData,
-                pageTitle: "Galería - Red Madres Solidarias",
-                sectionTitle: "Galería de Fotos",
-                content: "Momentos destacados de nuestras actividades, entregas y talleres."
+                ...galeriaData
             };
             break;
         case '/voluntariado.html':
