@@ -5,15 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{pageTitle}}</title>
     <link rel="stylesheet" href="less/style.less">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="js/main.js" defer></script>
 </head>
 <body>
     {{> header}}
 
     <main class="main-content">
-        <section class="info-card">
-            <h2>{{sectionTitle}}</h2>
-            <p>{{content}}</p>
+        <section id="eventos-y-programas" class="eventos-container">
+            <header class="section-header">
+                <h2>{{sectionHeader.title}}</h2>
+                <p>{{sectionHeader.description}}</p>
+            </header>
+
+            {{#each categorias}}
+            <div class="eventos-categoria">
+                <h3>{{titulo}}</h3>
+
+                <div class="grid-cards">
+                    {{#each eventos}}
+                    <article class="card-evento">
+                        <div class="card-image">
+                            <img src="{{imagen}}" alt="{{alt}}">
+                            <span class="badge {{badgeClase}}">{{badgeTexto}}</span>
+                        </div>
+                        <div class="card-content">
+                            <h4>{{titulo}}</h4>
+                            <p class="zona"><strong>{{etiquetaZona}}</strong> {{zona}}</p>
+                            <p>{{descripcion}}</p>
+                        </div>
+                    </article>
+                    {{/each}}
+                </div>
+            </div>
+            {{/each}}
         </section>
     </main>
 

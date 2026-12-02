@@ -6,7 +6,7 @@
     <nav class="navbar">
         <ul>
             {{#each navLinks}}
-            <li><a href="{{url}}">{{label}}</a></li>
+            <li><a href="{{url}}" {{#if active}}class="active"{{/if}}>{{label}}</a></li>
             {{/each}}
         </ul>
     </nav>

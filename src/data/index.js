@@ -1,3 +1,7 @@
+import eventosData from './pages/eventos.js';
+import programasData from './pages/programas.js';
+import proyectosData from './pages/proyectos.js';
+
 export const getData = (page) => {
     let contextData = {
         siteTitle: "Asociación Red Madres Solidarias",
@@ -62,25 +66,19 @@ export const getData = (page) => {
         case '/proyectos.html':
             contextData = {
                 ...contextData,
-                pageTitle: "Proyectos - Red Madres Solidarias",
-                sectionTitle: "Nuestros Proyectos",
-                content: "Conoce las iniciativas y proyectos en desarrollo para apoyar a nuestras comunidades."
+                ...proyectosData
             };
             break;
         case '/programas.html':
             contextData = {
                 ...contextData,
-                pageTitle: "Programas - Red Madres Solidarias",
-                sectionTitle: "Programas de Apoyo",
-                content: "Programas de formación, salud, apoyo psicológico y emprendimiento."
+                ...programasData
             };
             break;
         case '/eventos.html':
             contextData = {
                 ...contextData,
-                pageTitle: "Eventos - Red Madres Solidarias",
-                sectionTitle: "Próximos Eventos",
-                content: "Participa en nuestras actividades benéficas, talleres y eventos especiales."
+                ...eventosData
             };
             break;
         case '/emprendimiento.html':
@@ -123,5 +121,10 @@ export const getData = (page) => {
                 content: "Bienvenidos a nuestro portal web."
             };
     }
+    contextData.navLinks = contextData.navLinks.map(link => ({
+        ...link,
+        active: page === `/${link.url}` || (page === '/' && link.url === 'index.html')
+    }));
+
     return contextData;
 };

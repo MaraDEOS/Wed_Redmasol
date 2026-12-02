@@ -1,13 +1,36 @@
-// Variables y Configuración Base
 @bg-color-start: #eef2f5;
 @bg-color-end: #e0e7ff;
 @text-dark: #2c3e50;
 @primary-blue: #1A237E;
+@primary-blue-mid: #283593;
 @primary-orange: #E65100;
+@primary-orange-light: #ff7043;
 @accent-yellow: #FBC02D;
+@accent-amber: #ffa007;
 @white: #ffffff;
 @nav-bg: #e2e8f4;
+@nav-pill-bg: #f0f3ff;
 @text-light: #555555;
+@text-body: #444444;
+@text-muted: #4a5568;
+
+@radius-md: 8px;
+@radius-lg: 12px;
+@radius-pill: 15px;
+
+@break-tablet: 992px;
+@break-mobile: 768px;
+@break-xs: 480px;
+
+.subrayado-amarillo(@ancho: 60px, @color: @accent-yellow) {
+    content: '';
+    display: block;
+    width: @ancho;
+    height: 3px;
+    background: @color;
+    margin: 0.5rem auto 0 auto;
+    border-radius: 2px;
+}
 
 html, body {
     overflow-x: hidden;
@@ -28,10 +51,10 @@ body {
     min-height: 100vh;
 }
 
-a { 
-    text-decoration: none; 
+a {
+    text-decoration: none;
 }
 
-ul { 
-    list-style: none; 
+ul {
+    list-style: none;
 }
