@@ -3,20 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{pageTitle}}</title>
+    <meta name="description" content="Emprendimiento - Asociación Red Madres Solidarias">
+    <title>Emprendimiento - Asociación Red Madres Solidarias</title>
     <link rel="stylesheet" href="less/style.less">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="js/main.js" defer></script>
 </head>
 <body>
+
     {{> header}}
 
-    <main class="main-content">
-        <section class="info-card">
-            <h2>{{sectionTitle}}</h2>
-            <p>{{content}}</p>
+    <section class="hero-section">
+        <h1>Emprendimiento Social</h1>
+        <p class="slogan">Impulsando la autonomía e independencia de nuestras madres cuidadoras</p>
+    </section>
+
+    <main class="main-content emprendimiento-page">
+        <section class="info-card border-orange">
+            <h2>Nuestros Emprendimientos</h2>
+            <p>
+                Promovemos la inclusión económica de las madres mediante la creación, fortalecimiento y 
+                promoción de proyectos productivos que generan sostenibilidad para sus familias.
+            </p>
+        </section>
+
+        <section class="mision-valores emprendimiento-grid">
+            <div class="card">
+                <img src="img/emp1.jpg" alt="Repostería Artesanal" class="card-img">
+                <h3>Repostería y Dulces</h3>
+                <p>Elaboración y comercialización de galletas y bocadillos artesanales preparados por las madres.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/emp2.jpg" alt="Productos Locales Sabor Sureño" class="card-img">
+                <h3>Gastronomía Local</h3>
+                <p>Comercialización de snacks y bocadillos tradicionales a través de microemprendimientos locales.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/emp3.jpg" alt="Joyería y Bisutería" class="card-img">
+                <h3>Artesanías y Bisutería</h3>
+                <p>Exhibición y venta directa de accesorios, joyería artesanal y manualidades únicas.</p>
+            </div>
         </section>
     </main>
 
     {{> footer}}
+
 </body>
 </html>
