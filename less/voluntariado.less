@@ -1,0 +1,119 @@
+.areas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+    text-align: left;
+
+    .area-item {
+        img {
+            width: 100%;
+            border-radius: @radius-md;
+            margin-bottom: 1.2rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h3 {
+            color: @primary-blue;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            font-size: 0.95rem;
+            color: @text-light;
+        }
+    }
+}
+
+.volunteer-container {
+    max-width: 1100px;
+    margin: 4rem auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    padding: 0 1.5rem;
+    width: 100%;
+
+    @media (max-width: @break-mobile) {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        margin: 2.5rem auto;
+    }
+}
+
+.volunteer-info {
+    h2 {
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+        color: @primary-blue;
+    }
+
+    p {
+        color: @text-light;
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        line-height: 1.7;
+    }
+}
+
+.volunteer-form {
+    background: @white;
+    padding: 3rem;
+    border-radius: @radius-lg;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+    border-top: 6px solid @primary-orange;
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+
+    label {
+        display: block;
+        font-size: 0.85rem;
+        color: @primary-blue;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 1rem;
+        border: 1px solid @nav-bg;
+        background: @nav-pill-bg;
+        border-radius: @radius-md;
+        font-family: inherit;
+        transition: all 0.3s;
+
+        &:focus {
+            outline: none;
+            border-color: @primary-orange;
+            background: @white;
+            box-shadow: 0 0 0 3px rgba(230, 81, 0, 0.15);
+        }
+    }
+}
+
+.btn-dark {
+    background: @primary-blue;
+    color: @white;
+    padding: 1rem 2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: none;
+    border-radius: @radius-pill;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+
+    &:hover {
+        background: @primary-orange;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 15px rgba(230, 81, 0, 0.2);
+    }
+}
