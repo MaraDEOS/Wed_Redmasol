@@ -4,6 +4,9 @@ import proyectosData from './pages/proyectos.js';
 import galeriaData from './pages/galeria.js';
 import acercaData from './pages/acercade.js';
 import conocenosData from './pages/conocenos.js';
+// TODO Fernando Barahona
+import noticiasData from './pages/noticias.js';
+import contactoData from './pages/contacto.js';
 
 export const getData = (page) => {
     let contextData = {
@@ -64,7 +67,9 @@ export const getData = (page) => {
                 ...contextData,
                 pageTitle: "Contacto - Red Madres Solidarias",
                 sectionTitle: "Contáctanos",
-                content: "Ponte en contacto con nosotros para más información, donaciones o voluntariado."
+                content: "Ponte en contacto con nosotros para más información, donaciones o voluntariado.",
+                // TODO Fernando Barahona
+                ...contactoData
             };
             break;
         case '/proyectos.html':
@@ -112,7 +117,9 @@ export const getData = (page) => {
                 ...contextData,
                 pageTitle: "Noticias - Red Madres Solidarias",
                 sectionTitle: "Últimas Noticias",
-                content: "Entérate de las actividades recientes, logros y avisos importantes de la asociación."
+                content: "Entérate de las actividades recientes, logros y avisos importantes de la asociación.",
+                // TODO Fernando Barahona
+                ...noticiasData
             };
             break;
         default:
