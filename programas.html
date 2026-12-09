@@ -17,18 +17,20 @@
     </section>
 
     <main class="main-content">
-        <section class="info-card">
+        <section class="info-card info-card--left">
             <h2>{{intro.titulo}}</h2>
             {{#each intro.parrafos}}
             <p>{{this}}</p>
             {{/each}}
         </section>
 
-        <section class="mision-valores">
+        <section class="mision-valores programas-grid">
             {{#each programas}}
             <div class="card">
                 {{#if imagen}}
-                <img src="{{imagen}}" alt="{{alt}}" class="card-img">
+                <div class="card-media">
+                    <img src="{{imagen}}" alt="{{alt}}" class="card-img">
+                </div>
                 {{/if}}
                 <h3>{{titulo}}</h3>
                 {{#each parrafos}}
@@ -39,7 +41,7 @@
         </section>
 
         {{#each secciones}}
-        <section class="info-card {{#if highlight}}highlight{{/if}}">
+        <section class="info-card info-card--left {{#if highlight}}highlight{{/if}}">
             <h2>{{titulo}}</h2>
             {{#each parrafos}}
             <p>{{this}}</p>

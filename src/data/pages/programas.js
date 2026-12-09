@@ -41,6 +41,8 @@ const programasData = {
             ]
         },
         {
+            imagen: "img/donacion.jpg",
+            alt: "Gestión de Donaciones",
             titulo: "Gestión de Donaciones",
             parrafos: [
                 "Programa destinado a gestionar donaciones como apoyo para familias que atraviesan situaciones de necesidad.",
