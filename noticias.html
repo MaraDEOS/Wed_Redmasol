@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,16 +8,43 @@
     <link rel="stylesheet" href="less/style.less">
     <script src="js/main.js" defer></script>
 </head>
+
 <body>
     {{> header}}
+
+    <section class="hero-section">
+        <h1>{{heroNoticias.title}}</h1>
+        <p class="slogan">{{heroNoticias.subtitle}}</p>
+    </section>
 
     <main class="main-content">
         <section class="info-card">
             <h2>{{sectionTitle}}</h2>
             <p>{{content}}</p>
         </section>
+
+        <section class="noticias-section" aria-label="Listado de noticias">
+            <div class="noticias-grid">
+                {{#each noticias}}
+                <article class="noticia-card">
+                    <div class="noticia-img">
+                        <img src="{{this.imagen}}" alt="{{this.titulo}}" loading="lazy">
+                    </div>
+                    <div class="noticia-contenido">
+                        <div class="noticia-meta">
+                            <span class="noticia-categoria">{{this.categoria}}</span>
+                            <span class="noticia-fecha">{{this.fecha}}</span>
+                        </div>
+                        <h3>{{this.titulo}}</h3>
+                        <p>{{this.resumen}}</p>
+                    </div>
+                </article>
+                {{/each}}
+            </div>
+        </section>
     </main>
 
     {{> footer}}
 </body>
+
 </html>
