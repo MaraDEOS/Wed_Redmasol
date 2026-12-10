@@ -42,6 +42,16 @@
     border-radius: @radius-lg;
     border-top: 4px solid @primary-orange;
     box-shadow: 0 5px 17px rgba(20, 35, 70, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+
+        .about-card__icon {
+            transform: scale(1.06);
+        }
+    }
 
     h2 {
         color: @primary-blue;
@@ -87,6 +97,7 @@
         color: @white;
         background: linear-gradient(135deg, @primary-orange, @accent-amber);
         font-size: 1.8rem;
+        transition: transform 0.3s ease;
     }
 }
 
@@ -99,6 +110,16 @@
     background: @white;
     border-radius: @radius-lg;
     box-shadow: 0 5px 17px rgba(20, 35, 70, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+
+        .about-commitment__media img {
+            transform: scale(1.04);
+        }
+    }
 
     h2 {
         color: @primary-blue;
@@ -112,11 +133,18 @@
         margin-bottom: 1rem;
     }
 
+    &__media {
+        overflow: hidden;
+        border-radius: @radius-md;
+    }
+
     img {
+        display: block;
         width: 100%;
         height: 280px;
         object-fit: cover;
         border-radius: @radius-md;
+        transition: transform 0.35s ease;
     }
 }
 
