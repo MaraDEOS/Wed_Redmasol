@@ -20,7 +20,14 @@
             <article class="about-card">
                 <span class="about-card__icon">{{icono}}</span>
                 <h2>{{titulo}}</h2>
-                <p>{{texto}}</p>
+                {{#if texto}}<p>{{texto}}</p>{{/if}}
+                {{#if valores}}
+                <ul class="lista-valores">
+                    {{#each valores}}
+                    <li><strong>{{nombre}}:</strong> {{descripcion}}</li>
+                    {{/each}}
+                </ul>
+                {{/if}}
             </article>
             {{/each}}
         </section>

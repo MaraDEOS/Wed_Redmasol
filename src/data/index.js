@@ -56,9 +56,7 @@ export const getData = (page) => {
         case '/acercade.html':
             contextData = {
                 ...contextData,
-                pageTitle: "Acerca de Nosotros - Red Madres Solidarias",
-                sectionTitle: "Acerca de Nosotros",
-                content: "Conoce más sobre nuestra historia, valores, visión y el equipo humano que hace posible nuestra labor en beneficio de las madres y familias en Honduras."
+                ...acercaData
             };
             break;
         case '/contactos.html':

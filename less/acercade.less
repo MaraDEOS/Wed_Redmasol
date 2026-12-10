@@ -55,6 +55,28 @@
         font-size: 0.96rem;
     }
 
+    .lista-valores {
+        list-style: none;
+        padding: 0;
+        margin: 0.5rem 0 0;
+        text-align: left;
+
+        li {
+            padding: 0.3rem 0;
+            font-size: 0.95rem;
+            color: @text-body;
+            border-bottom: 1px dashed rgba(0, 0, 0, 0.06);
+
+            &:last-child {
+                border-bottom: none;
+            }
+
+            strong {
+                color: @primary-blue;
+            }
+        }
+    }
+
     &__icon {
         display: inline-flex;
         align-items: center;
