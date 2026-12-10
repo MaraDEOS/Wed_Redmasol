@@ -1,0 +1,146 @@
+/* Pantalla: Conócenos / Inicio */
+.conocenos-container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.conocenos-hero {
+    min-height: 310px;
+    justify-content: center;
+
+    .hero-eyebrow {
+        color: @accent-yellow;
+        font-size: 0.82rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+    }
+
+    h1 { max-width: 850px; }
+}
+
+.conocenos-intro {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding: 3.5rem 0;
+
+    h2 {
+        color: @primary-blue;
+        font-size: clamp(1.7rem, 3vw, 2.2rem);
+        line-height: 1.2;
+        margin: 0.4rem 0 1rem;
+    }
+
+    p {
+        color: @text-body;
+        line-height: 1.8;
+        margin-bottom: 1.2rem;
+    }
+
+    &__image {
+        padding: 0.8rem;
+        background: @white;
+        border-radius: @radius-lg;
+        box-shadow: 0 7px 20px rgba(20, 35, 70, 0.12);
+
+        img {
+            display: block;
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            border-radius: @radius-md;
+        }
+    }
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 0.75rem 1.4rem;
+    color: @primary-blue;
+    border: 2px solid @primary-blue;
+    border-radius: 24px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+
+    &:hover {
+        color: @white;
+        background: @primary-blue;
+    }
+}
+
+.conocenos-benefits {
+    padding: 2.5rem 0;
+}
+
+.conocenos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.conocenos-card {
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: @white;
+    border-radius: @radius-lg;
+    border-bottom: 4px solid @primary-orange;
+    box-shadow: 0 5px 17px rgba(20, 35, 70, 0.08);
+
+    h3 {
+        color: @primary-blue;
+        margin: 0.6rem 0;
+    }
+
+    p {
+        color: @text-body;
+        font-size: 0.96rem;
+        line-height: 1.65;
+    }
+
+    &__icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 56px;
+        height: 56px;
+        color: @white;
+        background: linear-gradient(135deg, @primary-orange, @accent-amber);
+        border-radius: 50%;
+        font-size: 1.8rem;
+    }
+}
+
+.conocenos-callout {
+    margin: 2rem 0 3rem;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    color: @white;
+    background: linear-gradient(120deg, @primary-blue, @primary-blue-mid);
+    border-radius: @radius-lg;
+
+    h2 { font-size: 1.7rem; margin-bottom: 0.5rem; }
+    p { max-width: 700px; margin: 0 auto 1rem; color: rgba(255,255,255,0.9); }
+
+    .btn-primary {
+        margin: 0.4rem;
+        background: linear-gradient(45deg, @primary-orange, @primary-orange-light);
+    }
+}
+
+@media (max-width: @break-tablet) {
+    .conocenos-intro { gap: 1.5rem; }
+    .conocenos-grid { grid-template-columns: 1fr 1fr; }
+    .conocenos-card:last-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: @break-mobile) {
+    .conocenos-container { padding: 0 1rem; }
+    .conocenos-intro { grid-template-columns: 1fr; padding: 2.5rem 0; }
+    .conocenos-intro__image img { height: 230px; }
+    .conocenos-grid { grid-template-columns: 1fr; }
+    .conocenos-card:last-child { grid-column: auto; }
+    .conocenos-callout { padding: 2rem 1rem; }
+}

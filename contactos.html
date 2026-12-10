@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{pageTitle}}</title>
+    <link rel="stylesheet" href="less/style.less">
+    <script src="js/main.js" type="module" defer></script>
+</head>
+
+<body>
+    {{> header}}
+
+    <section class="hero-section">
+        <img src="{{bannerContacto}}" alt="Banner Contacto Asociación Red Madres Solidarias" class="contacto-banner">
+        <h1>{{heroContacto.title}}</h1>
+        <p class="slogan">{{heroContacto.subtitle}}</p>
+    </section>
+
+    <main class="main-content">
+        <section class="info-card">
+            <h2>{{sectionTitle}}</h2>
+            <p>{{content}}</p>
+        </section>
+
+        <section class="contacto-section" aria-label="Sección de contacto">
+            <div class="contacto-grid">
+                <aside class="contacto-info">
+                    <h3>Información de Contacto</h3>
+                    <ul>
+                        <li><strong>Ubicación:</strong> {{infoContacto.ubicacion}}</li>
+                        <li><strong>Correo:</strong> {{infoContacto.correo}}</li>
+                        <li><strong>Teléfono:</strong> {{infoContacto.telefono}}</li>
+                        <li><strong>Horario:</strong> {{infoContacto.horario}}</li>
+                    </ul>
+                </aside>
+
+                <div class="contacto-formulario-box">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form class="form-contacto" novalidate>
+                        <div class="form-grupo">
+                            <label for="nombre">Nombre completo</label>
+                            <input id="nombre" type="text" name="nombre" placeholder="Ingresa tu nombre completo"
+                                required>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="telefono">Teléfono</label>
+                            <input id="telefono" type="tel" name="telefono" placeholder="Ej. 9999-9999" required>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="email">Correo electrónico</label>
+                            <input id="email" type="email" name="email" placeholder="correo@ejemplo.com" required>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="4"
+                                placeholder="Escribe aquí tu consulta o mensaje..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    {{> footer}}
+</body>
+
+</html>

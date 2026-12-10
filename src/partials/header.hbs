@@ -1,0 +1,13 @@
+<header class="header">
+    <div class="logo-container">
+        <img src="{{logo}}" alt="Logo Asociación Red Madres Solidarias" class="logo-img">
+    </div>
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav class="navbar">
+        <ul>
+            {{#each navLinks}}
+            <li><a href="{{url}}" {{#if active}}class="active"{{/if}}>{{label}}</a></li>
+            {{/each}}
+        </ul>
+    </nav>
+</header>

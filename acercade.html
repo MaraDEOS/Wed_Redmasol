@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{pageTitle}}</title>
+    <link rel="stylesheet" href="less/style.less">
+    <script src="js/main.js" type="module" defer></script>
+</head>
+<body>
+    {{> header}}
+    <main class="about-page">
+        <section class="about-hero">
+            <span class="section-kicker">REDMASOL</span>
+            <h1>{{aboutHero.title}}</h1>
+            <p>{{aboutHero.subtitle}}</p>
+        </section>
+        <section class="about-grid">
+            {{#each aboutSections}}
+            <article class="about-card">
+                <span class="about-card__icon">{{icono}}</span>
+                <h2>{{titulo}}</h2>
+                <p>{{texto}}</p>
+            </article>
+            {{/each}}
+        </section>
+        <section class="about-commitment">
+            <div class="about-commitment__content">
+                <span class="section-kicker">Seguimos adelante</span>
+                <h2>{{aboutClosing.titulo}}</h2>
+                <p>{{aboutClosing.texto}}</p>
+                <a href="voluntariado.html" class="btn-primary">Forma parte de REDMASOL</a>
+            </div>
+            <img src="img/Convenio.png" alt="Alianzas y trabajo conjunto de REDMASOL">
+        </section>
+    </main>
+    {{> footer}}
+</body>
+</html>
